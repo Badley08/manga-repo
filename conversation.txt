@@ -1,0 +1,5 @@
+voici le  nouveau lien du site web: https://rimuscan.fr/
+voici le repo de base: https://github.com/komizoku/manga-repo
+voici le fichier qui permet d'acceder au apk:https://github.com/komizoku/manga-repo/blob/repo/index.min.json
+voici comment ca doit etre a la fin: https://raw.githubusercontent.com/yuzono/manga-repo/repo/index.min.json
+ne push pas les codes sources seulement les apk et les fichiers permettant au fonctionnement de l'extension

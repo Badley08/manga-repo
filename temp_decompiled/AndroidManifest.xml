@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="eu.kanade.tachiyomi.extension.fr.rimuscans" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-feature android:name="tachiyomi.extension"/>
+    <application android:allowBackup="false" android:extractNativeLibs="true" android:icon="@mipmap/ic_launcher" android:label="Tachiyomi: Rimu Scans">
+        <meta-data android:name="tachiyomi.extension.class" android:value=".RimuScans"/>
+        <meta-data android:name="tachiyomi.extension.nsfw" android:value="0"/>
+    </application>
+</manifest>
