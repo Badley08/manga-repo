@@ -1,1 +1,11 @@
 *.idsig
+temp_decompiled/
+tachiyomi-fr.rimuscans-v1.4.34/
+rebuilt.apk
+signed.apk
+my-release-key.keystore
+update_json.ps1
+parse.ps1
+implementation_plan.md
+task.md
+*.log
